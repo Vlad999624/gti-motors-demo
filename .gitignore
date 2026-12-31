@@ -1,0 +1,10 @@
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.blend[0-9]*
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
